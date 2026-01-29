@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Chorona</string>
+    <string name="assistant_id">94a4503b-d676-402d-b636-13acfcc1ed96</string>
+    <string name="assistant_api_key">w8jJFh4qSCW2T7b5nkEblkuwdrohoc6YzWO7zY9iommh</string>
+    <string name="assistant_url">https://api.eu-gb.assistant.watson.cloud.ibm.com</string>
+</resources>

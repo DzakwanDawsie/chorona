@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundDefault">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="15dp"
+            android:orientation="vertical"
+            android:background="@color/backgroundWhite">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Himbauan selama masa pandemi"
+                android:background="@drawable/ic_corona_label"
+                android:backgroundTint="@color/backgroundDanger"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                style="@style/SubTitle"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Tinggal di rumah; bekerja dari rumah, belajar dari rumah, dan beribadah di rumah. Selalu pakai masker yang menutup hidung dan mulut jika terpaksa harus melakukan kegiatan di luar rumah"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                style="@style/Description"/>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:padding="15dp"
+            android:orientation="vertical"
+            android:background="@color/backgroundWhite">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gejala"
+                android:background="@drawable/ic_corona_label"
+                android:backgroundTint="@color/backgroundWarning"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                style="@style/SubTitle"/>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="15dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundWarning">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/sore_throat"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Batuk dan Nyeri Tenggorokan"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundWarning">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/fever"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Demam suhu tinggi / Ada riwayat demam"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundWarning">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/breathless"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="2"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Sesak napas"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:padding="15dp"
+            android:orientation="vertical"
+            android:background="@color/backgroundWhite">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pencegahan"
+                android:background="@drawable/ic_corona_label"
+                android:backgroundTint="@color/backgroundSuccess"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                style="@style/SubTitle"/>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="15dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundSuccess">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/stay_home"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="3"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Tetap tinggal di rumah;"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundSuccess">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/hand_wash"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="3"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Cuci tangan dengan sabun dan air minimal 20 detik"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundSuccess">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/clean"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="3"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Bersihkan dan disinfeksi permukaan benda yang sering disentuh"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundSuccess">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/sneeze"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="3"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Tutupi mulut dan hidung saat batuk atau bersin"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundSuccess">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/mask"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="3"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Pakai masker jika Anda harus beraktivitas di luar rumah"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="200dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/ic_corona_label"
+                        android:backgroundTint="@color/backgroundSuccess">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:padding="10dp"
+                            android:src="@drawable/fruit"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:maxLines="3"
+                            android:lines="2"
+                            android:layout_marginStart="10dp"
+                            android:text="Terapkan pola hidup sehat dengan makanan bergizi"
+                            android:textAlignment="center"
+                            style="@style/Description"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="20dp"
+            android:padding="15dp"
+            android:orientation="vertical"
+            android:background="@color/backgroundWhite">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Layanan hotline Covid-19"
+                android:background="@drawable/ic_corona_label"
+                android:backgroundTint="@color/backgroundInfo"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                style="@style/SubTitle"/>
+
+            <LinearLayout
+                android:id="@+id/llTelp1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="match_parent"
+                    android:padding="5dp"
+                    android:src="@drawable/phone"
+                    app:tint="@color/backgroundInfo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="119"
+                    android:textAlignment="textStart"
+                    android:padding="5dp"
+                    style="@style/SubTitle"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llTelp2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="match_parent"
+                    android:padding="5dp"
+                    android:src="@drawable/phone"
+                    app:tint="@color/backgroundInfo"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="(021)-5210-411"
+                    android:textAlignment="textStart"
+                    android:padding="5dp"
+                    style="@style/SubTitle"/>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
